@@ -1,4 +1,4 @@
-# Dependabot opens weekly PRs for npm packages and GitHub Actions.
+# Dependabot opens monthly PRs for npm packages and GitHub Actions.
 # Node.js (mise.toml, engines, @types/node majors) and the Pulumi CLI are not
 # covered here: the Version check workflow reports them in an issue.
 version: 2
@@ -8,8 +8,7 @@ updates:
       - /
       - /infra/pulumi
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
       time: '05:00'
       timezone: America/Los_Angeles
     commit-message:
@@ -34,8 +33,7 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
-      day: monday
+      interval: monthly
       time: '05:00'
       timezone: America/Los_Angeles
     commit-message:
