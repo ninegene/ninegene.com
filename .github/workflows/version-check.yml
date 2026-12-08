@@ -1,12 +1,12 @@
 name: Version check
 
-# Weekly check of the versions Dependabot can't update: Node.js (mise.toml,
+# Monthly check of the versions Dependabot can't update: Node.js (mise.toml,
 # engines, @types/node) against the newest LTS and the Pulumi CLI against its
 # latest release. Opens or updates one issue while something is behind and
 # closes it when everything is current.
 on:
   schedule:
-    - cron: '0 13 * * 1' # Mondays 13:00 UTC (05:00 or 06:00 Pacific)
+    - cron: '0 13 1 * *' # The 1st of each month, 13:00 UTC (05:00 or 06:00 Pacific)
   workflow_dispatch:
 
 permissions:
