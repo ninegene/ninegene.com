@@ -15,6 +15,10 @@ export default defineConfig({
   compressHTML: false,
   build: { format: 'directory' },
   integrations: [sitemap()],
+  // Dev and preview port, unique per repo so dev servers from different repos can run
+  // together (workspace port registry: ninegene/.github AGENTS-base.md, "Local dev ports").
+  server: { host: '127.0.0.1', port: 4400 },
+  vite: { server: { strictPort: true } },
   markdown: {
     shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' } },
   },

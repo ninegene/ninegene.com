@@ -12,7 +12,7 @@ Requires Node.js 26 (LTS) and [just](https://just.systems). With [mise](https://
 
 ```bash
 just setup     # install dependencies
-just dev       # http://127.0.0.1:4321
+just dev       # http://127.0.0.1:4400
 just check     # everything CI checks
 ```
 
