@@ -8,7 +8,7 @@ setup:
     npm install
     npm install --prefix infra/pulumi
 
-# Start the dev server (drafts are shown) on http://127.0.0.1:4321.
+# Start the dev server (drafts are shown) on http://127.0.0.1:4400.
 dev:
     npm run dev
 
@@ -16,7 +16,7 @@ dev:
 build:
     npm run build
 
-# Serve the built site on http://127.0.0.1:4321.
+# Serve the built site on http://127.0.0.1:4400.
 preview: build
     npm run preview
 

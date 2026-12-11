@@ -19,7 +19,7 @@ Use `just` (see `justfile`):
 | Command              | What it does                                                                              |
 | -------------------- | ----------------------------------------------------------------------------------------- |
 | `just setup`         | Install site and infra dependencies                                                       |
-| `just dev`           | Dev server at http://127.0.0.1:4321                                                       |
+| `just dev`           | Dev server at http://127.0.0.1:4400                                                       |
 | `just preview`       | Build and serve `dist/`                                                                   |
 | `just check`         | Everything CI runs: Prettier, `astro check`, build, infra typecheck and tests, ShellCheck |
 | `just versions`      | Compare Node.js and the Pulumi CLI with their newest LTS and release                      |
